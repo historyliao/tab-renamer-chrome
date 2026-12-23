@@ -10,5 +10,20 @@
   "scripts": {
     "test": "node --test test/*.test.mjs",
     "test:e2e": "node test/e2e.mjs"
-  }
+  },
+  "license": "SEE LICENSE IN LICENSE",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/historyliao/tab-renamer-chrome.git"
+  },
+  "homepage": "https://github.com/historyliao/tab-renamer-chrome#readme",
+  "bugs": {
+    "url": "https://github.com/historyliao/tab-renamer-chrome/issues"
+  },
+  "keywords": [
+    "chrome-extension",
+    "tab-manager",
+    "tab-renamer",
+    "browser-extension"
+  ]
 }

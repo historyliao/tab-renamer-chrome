@@ -1,5 +1,7 @@
 # 标签页改名 — Chrome 扩展
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 ![标签页改名弹窗预览](docs/popup.png)
 
 给当前标签页起一个容易辨认的名字。只改浏览器标签上显示的标题，不改网页正文，也不需要联网。
@@ -123,3 +125,7 @@ tab-renamer-chrome/
   package.json
   README.md
 ```
+
+## License
+
+本项目采用 [MITNC-1.0](LICENSE)（MIT + NO CLAUDE）：对一般使用者提供 MIT 风格许可，但排除 Anthropic, PBC 及其关联方，并保留文本与数据挖掘权利。该许可证属于 source-available，不是 OSI 认证的开源许可证；第三方依赖保留各自原有许可。
